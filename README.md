@@ -40,6 +40,27 @@ The generated static site is written to `dist/`.
 - `assets/css/custom.css` — KOT3 visual customization
 - `assets/media/sharing.png` — social sharing image
 
+## Participant list
+
+The Participants section and separate PDF use the same roster in
+`data/participants.json`. The list includes every named row on the supplied
+workbook's `registration data` sheet, including participants without a presentation.
+Only the Name and Affiliation columns are published. Original wording is preserved;
+whitespace is normalized. Family-name-first entries `ZHU QINGYING` and
+`YAMAMOTO Taichi` have explicit sorting rules.
+
+To refresh from a new workbook, run `scripts/build_participants.py` with Python
+and the `openpyxl` and `reportlab` packages. In the Codex desktop environment:
+
+```bash
+/Users/yoshihiko.susuki/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 scripts/build_participants.py /path/to/workbook.xlsx --edition "November 28, 2026"
+```
+
+The script uses the bundled DejaVu fonts and writes the shared roster and PDF
+in `output/pdf/KOT3_participants.pdf`. The PDF is not published on the website.
+Review source names and affiliations,
+PDF pagination, and the site's participant search before publishing.
+
 Hugo Blox configuration is pinned in `go.mod`, `go.sum`, and `hugoblox.yaml`.
 
 Pushes to `main` are built and deployed automatically with GitHub Actions.

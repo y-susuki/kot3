@@ -1,0 +1,360 @@
+{
+  "edition": "November 28, 2026",
+  "people": [
+    {
+      "name": "Ian Abraham",
+      "affiliation": "University of Sydney/Yale University",
+      "sort_key": "abraham ian abraham"
+    },
+    {
+      "name": "Harry Asada",
+      "affiliation": "MIT",
+      "sort_key": "asada harry asada"
+    },
+    {
+      "name": "Shunta Asami",
+      "affiliation": "Kyoto University",
+      "sort_key": "asami shunta asami"
+    },
+    {
+      "name": "Tomislav Bazina",
+      "affiliation": "University of Rijeka, Faculty of Engineering",
+      "sort_key": "bazina tomislav bazina"
+    },
+    {
+      "name": "Max Beier",
+      "affiliation": "Technical University of Munich",
+      "sort_key": "beier max beier"
+    },
+    {
+      "name": "Lea Bold",
+      "affiliation": "TU Ilmenau",
+      "sort_key": "bold lea bold"
+    },
+    {
+      "name": "Ela Đimoti",
+      "affiliation": "Department of Mathematics, Faculty of Science, University of Zagreb",
+      "sort_key": "dimoti ela dimoti"
+    },
+    {
+      "name": "Zlatko Drmac",
+      "affiliation": "Faculty of Science, University of Zagreb",
+      "sort_key": "drmac zlatko drmac"
+    },
+    {
+      "name": "Soichiro Egawa",
+      "affiliation": "Osaka Metropolitan University",
+      "sort_key": "egawa soichiro egawa"
+    },
+    {
+      "name": "Riccardo Ferrari",
+      "affiliation": "Delft University of Technology",
+      "sort_key": "ferrari riccardo ferrari"
+    },
+    {
+      "name": "Shingo Gibo",
+      "affiliation": "Kyushu University",
+      "sort_key": "gibo shingo gibo"
+    },
+    {
+      "name": "Shu Hamanaka",
+      "affiliation": "Kyoto university",
+      "sort_key": "hamanaka shu hamanaka"
+    },
+    {
+      "name": "Naoyuki Hara",
+      "affiliation": "Osaka Metropolitan Univ.",
+      "sort_key": "hara naoyuki hara"
+    },
+    {
+      "name": "Yuka Hashimoto",
+      "affiliation": "NTT / RIKEN AIP",
+      "sort_key": "hashimoto yuka hashimoto"
+    },
+    {
+      "name": "Tetsuo Hatsuda",
+      "affiliation": "RIKEN",
+      "sort_key": "hatsuda tetsuo hatsuda"
+    },
+    {
+      "name": "Johannes Heeg",
+      "affiliation": "Technische Universität Ilmenau",
+      "sort_key": "heeg johannes heeg"
+    },
+    {
+      "name": "Takashi Hikihara",
+      "affiliation": "Kyoto University & National Institute of Informatics",
+      "sort_key": "hikihara takashi hikihara"
+    },
+    {
+      "name": "Shun Hirose",
+      "affiliation": "Kyoto University",
+      "sort_key": "hirose shun hirose"
+    },
+    {
+      "name": "Kumiko Hori",
+      "affiliation": "National Institute for Fusion Science",
+      "sort_key": "hori kumiko hori"
+    },
+    {
+      "name": "Yutaka Hori",
+      "affiliation": "Keio University",
+      "sort_key": "hori yutaka hori"
+    },
+    {
+      "name": "Hikaru Hoshino",
+      "affiliation": "University of Hyogo",
+      "sort_key": "hoshino hikaru hoshino"
+    },
+    {
+      "name": "Isao Ishikawa",
+      "affiliation": "Kyoto University",
+      "sort_key": "ishikawa isao ishikawa"
+    },
+    {
+      "name": "Takumi Iwami",
+      "affiliation": "Kyoto University",
+      "sort_key": "iwami takumi iwami"
+    },
+    {
+      "name": "Mecon Joshi",
+      "affiliation": "Kyoto University",
+      "sort_key": "joshi mecon joshi"
+    },
+    {
+      "name": "Ervin Kamenar",
+      "affiliation": "University of Rijeka, Faculty of Engineering",
+      "sort_key": "kamenar ervin kamenar"
+    },
+    {
+      "name": "Natsuki Katayama",
+      "affiliation": "Kyoto university",
+      "sort_key": "katayama natsuki katayama"
+    },
+    {
+      "name": "Yuzuru Kato",
+      "affiliation": "Future University Hakodate",
+      "sort_key": "kato yuzuru kato"
+    },
+    {
+      "name": "Yoshinobu Kawahara",
+      "affiliation": "The University of Osaka / RIKEN",
+      "sort_key": "kawahara yoshinobu kawahara"
+    },
+    {
+      "name": "Ryota Kobayashi",
+      "affiliation": "The University of Tokyo",
+      "sort_key": "kobayashi ryota kobayashi"
+    },
+    {
+      "name": "Marko Kozlov",
+      "affiliation": "University of Rijeka Faculty of Engineering",
+      "sort_key": "kozlov marko kozlov"
+    },
+    {
+      "name": "Teiji Kunihiro",
+      "affiliation": "YITP, Kyoto U.",
+      "sort_key": "kunihiro teiji kunihiro"
+    },
+    {
+      "name": "Gen Kurosawa",
+      "affiliation": "RIKEN iTHEMS",
+      "sort_key": "kurosawa gen kurosawa"
+    },
+    {
+      "name": "Yueheng Lan",
+      "affiliation": "Beijing University of Posts and Telecommunications",
+      "sort_key": "lan yueheng lan"
+    },
+    {
+      "name": "Armin Lederer",
+      "affiliation": "National University of Singapore",
+      "sort_key": "lederer armin lederer"
+    },
+    {
+      "name": "David Liović",
+      "affiliation": "Faculty of Engineering, University of Rijeka",
+      "sort_key": "liovic david liovic"
+    },
+    {
+      "name": "Domenico Lippolis",
+      "affiliation": "RIKEN - iTHEMS",
+      "sort_key": "lippolis domenico lippolis"
+    },
+    {
+      "name": "Alex Mauroy",
+      "affiliation": "University of Namur",
+      "sort_key": "mauroy alex mauroy"
+    },
+    {
+      "name": "Igor Mezic",
+      "affiliation": "UCSB",
+      "sort_key": "mezic igor mezic"
+    },
+    {
+      "name": "Yuta Miwa",
+      "affiliation": "Kyoto University",
+      "sort_key": "miwa yuta miwa"
+    },
+    {
+      "name": "Yuri Miyazaki",
+      "affiliation": "Tokyo City University",
+      "sort_key": "miyazaki yuri miyazaki"
+    },
+    {
+      "name": "Shiu Mochiyama",
+      "affiliation": "Kyoto University",
+      "sort_key": "mochiyama shiu mochiyama"
+    },
+    {
+      "name": "Jeff Moehlis",
+      "affiliation": "University of California, Santa Barbara",
+      "sort_key": "moehlis jeff moehlis"
+    },
+    {
+      "name": "Hiroya Nakao",
+      "affiliation": "Institute of Science Tokyo",
+      "sort_key": "nakao hiroya nakao"
+    },
+    {
+      "name": "Saori Nakashita",
+      "affiliation": "Disaster Prevention Research Institute, Kyoto University",
+      "sort_key": "nakashita saori nakashita"
+    },
+    {
+      "name": "Norihisa Namura",
+      "affiliation": "Institute of Science Tokyo",
+      "sort_key": "namura norihisa namura"
+    },
+    {
+      "name": "Antonio Navarra",
+      "affiliation": "CMCC",
+      "sort_key": "navarra antonio navarra"
+    },
+    {
+      "name": "Marcos Netto",
+      "affiliation": "New Jersey Institute of Technology",
+      "sort_key": "netto marcos netto"
+    },
+    {
+      "name": "Tam W. Nguyen",
+      "affiliation": "Kyoto University",
+      "sort_key": "nguyen tam w. nguyen"
+    },
+    {
+      "name": "Satoshi Oishi",
+      "affiliation": "The university of Osaka",
+      "sort_key": "oishi satoshi oishi"
+    },
+    {
+      "name": "Masanori Oshima",
+      "affiliation": "TU Ilmenau",
+      "sort_key": "oshima masanori oshima"
+    },
+    {
+      "name": "William Redman",
+      "affiliation": "Johns Hopkins University",
+      "sort_key": "redman william redman"
+    },
+    {
+      "name": "Serge Richard",
+      "affiliation": "Nagoya University",
+      "sort_key": "richard serge richard"
+    },
+    {
+      "name": "Takashi Sakajo",
+      "affiliation": "Kyoto University",
+      "sort_key": "sakajo takashi sakajo"
+    },
+    {
+      "name": "Kazuma Sekiguchi",
+      "affiliation": "Tokyo City University",
+      "sort_key": "sekiguchi kazuma sekiguchi"
+    },
+    {
+      "name": "Lu Shi",
+      "affiliation": "Tsinghua University",
+      "sort_key": "shi lu shi"
+    },
+    {
+      "name": "Daiya Shiojiri",
+      "affiliation": "Chiba University",
+      "sort_key": "shiojiri daiya shiojiri"
+    },
+    {
+      "name": "Yoshihiko Susuki",
+      "affiliation": "Kyoto University",
+      "sort_key": "susuki yoshihiko susuki"
+    },
+    {
+      "name": "Keisuke Taga",
+      "affiliation": "Tokyo University of Science",
+      "sort_key": "taga keisuke taga"
+    },
+    {
+      "name": "Naoya Takeishi",
+      "affiliation": "The University of Tokyo",
+      "sort_key": "takeishi naoya takeishi"
+    },
+    {
+      "name": "Vincent Thibeault",
+      "affiliation": "Yale University",
+      "sort_key": "thibeault vincent thibeault"
+    },
+    {
+      "name": "Caroline Wormell",
+      "affiliation": "The University of Sydney",
+      "sort_key": "wormell caroline wormell"
+    },
+    {
+      "name": "Karl Worthmann",
+      "affiliation": "TU Ilmenau",
+      "sort_key": "worthmann karl worthmann"
+    },
+    {
+      "name": "Buzhou Xu",
+      "affiliation": "SINKO INDUSTRIES LTD., Japan (Master’s graduate in Mechanical Systems, Tokyo City University)",
+      "sort_key": "xu buzhou xu"
+    },
+    {
+      "name": "Yuanchao Xu",
+      "affiliation": "Kyoto University",
+      "sort_key": "xu yuanchao xu"
+    },
+    {
+      "name": "Taiki Yamada",
+      "affiliation": "The University of Tokyo",
+      "sort_key": "yamada taiki yamada"
+    },
+    {
+      "name": "Keiko Yamamoto",
+      "affiliation": "Kyoto University",
+      "sort_key": "yamamoto keiko yamamoto"
+    },
+    {
+      "name": "YAMAMOTO Taichi",
+      "affiliation": "University of Tokyo, Graduate school of Frontier Science",
+      "sort_key": "yamamoto yamamoto taichi"
+    },
+    {
+      "name": "Xin (Cindy) Yee",
+      "affiliation": "University of Colorado Colorado Springs",
+      "sort_key": "yee xin (cindy) yee"
+    },
+    {
+      "name": "Enoch Yeung",
+      "affiliation": "University of California, Santa Barbara",
+      "sort_key": "yeung enoch yeung"
+    },
+    {
+      "name": "Junki Yoshikara",
+      "affiliation": "Kyoto University",
+      "sort_key": "yoshikara junki yoshikara"
+    },
+    {
+      "name": "ZHU QINGYING",
+      "affiliation": "Graduate School of Mathematics, Nagoya University",
+      "sort_key": "zhu zhu qingying"
+    }
+  ]
+}

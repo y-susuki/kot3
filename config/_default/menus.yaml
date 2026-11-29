@@ -8,6 +8,9 @@ main:
   - name: Program
     url: '#program'
     weight: 30
+  - name: Participants
+    url: '#participants'
+    weight: 35
   - name: Committee
     url: '#committee'
     weight: 40

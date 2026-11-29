@@ -13,6 +13,28 @@
   --kot-border: #e4d7e1;
 }
 
+/* Participant roster uses the same source as the separate PDF. */
+.kot3-participants { background: var(--kot-brand-pale) !important; color: var(--kot-ink); }
+.kot3-participants-header { margin-bottom: 2rem; }
+.kot3-participants-header h2 { color: var(--kot-brand); }
+.kot3-participants-header p { margin: 1rem 0 1.5rem; }
+.kot3-participants-tools { margin-bottom: 1.25rem; }
+.kot3-participants-tools label { display: block; margin-bottom: .5rem; font-weight: 700; }
+.kot3-participants-tools input { width: min(100%, 35rem); box-sizing: border-box; padding: .75rem 1rem; border: 1px solid var(--kot-border); border-radius: .4rem; background: #fff; color: var(--kot-ink); font: inherit; }
+.kot3-participants-tools input:focus-visible { outline: 3px solid var(--kot-brand); outline-offset: 3px; }
+.kot3-participants-tools p { margin-top: .65rem; font-size: 1rem; }
+.kot3-participants-table { width: 100%; table-layout: fixed; border-collapse: collapse; background: #fff; text-align: left; }
+.kot3-participants-table th, .kot3-participants-table td { padding: .85rem 1.15rem; vertical-align: top; border-bottom: 1px solid var(--kot-border); overflow-wrap: anywhere; font-size: 1rem; line-height: 1.5; }
+.kot3-participants-table th:first-child { width: 34%; }
+.kot3-participants-table thead { background: var(--kot-brand); color: #fff; }
+.kot3-participants-table tbody th { color: var(--kot-brand); font-weight: 700; }
+.kot3-participants-table tbody tr:nth-child(even) { background: var(--kot-brand-pale); }
+.kot3-participants [hidden] { display: none !important; }
+@media (max-width: 640px) {
+  .kot3-participants-table th, .kot3-participants-table td { padding: .75rem .6rem; }
+  .kot3-participants-table th:first-child { width: 38%; }
+}
+
 html {
   scroll-behavior: smooth;
   font-size: 100%;

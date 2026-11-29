@@ -109,6 +109,16 @@ sections:
       spacing:
         padding: ["7rem", "0", "7rem", "0"]
 
+  - block: participants-list
+    id: participants
+    content:
+      title: Participants
+    design:
+      columns: '1'
+      css_class: kot3-participants
+      spacing:
+        padding: ["7rem", "0", "7rem", "0"]
+
   - block: team-showcase
     id: committee
     content:

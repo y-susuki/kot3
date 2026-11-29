@@ -1,0 +1,46 @@
+{{/* Public name/affiliation roster. The separate PDF is not published here. */}}
+{{ $roster := hugo.Data.participants }}
+<div class="kot3-participants-container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-participants>
+  <header class="kot3-participants-header">
+    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">Participants</h2>
+    <p>{{ len $roster.people }} participants, listed alphabetically by family name.<br>As of {{ $roster.edition }}.</p>
+  </header>
+  <div class="kot3-participants-tools" hidden>
+    <label for="participant-search">Find a participant or affiliation</label>
+    <input id="participant-search" type="search" placeholder="Name or affiliation" autocomplete="off" aria-controls="participant-table">
+    <p data-participant-count role="status" aria-live="polite">Showing all {{ len $roster.people }} participants</p>
+  </div>
+  <table class="kot3-participants-table" id="participant-table">
+    <caption class="sr-only">KOT3 participants and affiliations</caption>
+    <thead><tr><th scope="col">Name</th><th scope="col">Affiliation</th></tr></thead>
+    <tbody>
+      {{ range $roster.people }}
+      <tr><th scope="row">{{ .name }}</th><td>{{ .affiliation }}</td></tr>
+      {{ end }}
+    </tbody>
+  </table>
+  <p data-participant-empty hidden>No participants match your search.</p>
+</div>
+<script>
+  (() => {
+    const root = document.querySelector('[data-participants]');
+    if (!root) return;
+    const input = root.querySelector('input');
+    const rows = Array.from(root.querySelectorAll('tbody tr'));
+    const normalize = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[Đđ]/g, 'd').toLowerCase();
+    const records = rows.map(row => ({ row, text: normalize(row.textContent) }));
+    root.querySelector('.kot3-participants-tools').hidden = false;
+    input.addEventListener('input', () => {
+      const words = normalize(input.value).trim().split(/\s+/).filter(Boolean);
+      let visible = 0;
+      records.forEach(({ row, text }) => {
+        row.hidden = !words.every(word => text.includes(word));
+        if (!row.hidden) visible++;
+      });
+      root.querySelector('[data-participant-count]').textContent = words.length
+        ? `Showing ${visible} of ${rows.length} participants`
+        : `Showing all ${rows.length} participants`;
+      root.querySelector('[data-participant-empty]').hidden = visible !== 0;
+    });
+  })();
+</script>
