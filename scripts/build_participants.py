@@ -35,6 +35,8 @@ def extract(source):
     rows = list(sheet.values)
     assert rows[0][:2] == ("Name", "Affiliation"), "Unexpected source columns"
     people = []
+    # Correct known source spelling before publishing or generating the PDF.
+    name_corrections = {"Junki Yoshikara": "Junki Yoshikawa"}
     # These two source names are written family-name first.
     family_first = {"ZHU QINGYING", "YAMAMOTO Taichi"}
     for row_number, row in enumerate(rows[1:], 2):
@@ -44,6 +46,7 @@ def extract(source):
             f"Missing name or affiliation at row {row_number}"
         )
         name, affiliation = (" ".join(value.split()) for value in row[:2])
+        name = name_corrections.get(name, name)
         family = name.split()[0 if name in family_first else -1]
         people.append({"name": name, "affiliation": affiliation,
                        "sort_key": alphabetical(family + " " + name)})
