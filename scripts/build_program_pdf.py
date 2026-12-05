@@ -36,7 +36,7 @@ PALE_ALT = colors.HexColor("#FAF8FA")
 RULE = colors.HexColor("#D4C6D1")
 
 NOTICE = (
-    "Tentative program as of November 29. It is subject to change. "
+    "Tentative program as of December 5. It is subject to change. "
     "Please note that the duration listed for each oral presentation includes a 5-minute Q&A."
 )
 
