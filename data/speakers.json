@@ -364,5 +364,12 @@
     "affiliation": "Technical University of Munich",
     "title": "TBA",
     "abstract": "TBA"
+  },
+  {
+    "name": "Shunta Asami",
+    "family_sort": "asami",
+    "affiliation": "Kyoto University",
+    "title": "Data-driven modeling of an inverter-based resource via STFT-based DMD",
+    "abstract": "TBD"
   }
 ]
