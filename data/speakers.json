@@ -362,8 +362,8 @@
     "name": "Max Beier",
     "family_sort": "beier",
     "affiliation": "Technical University of Munich",
-    "title": "TBA",
-    "abstract": "TBA"
+    "title": "Demystifying Linear Operator Learning for Control Systems",
+    "abstract": "Linear operators are an excellent abstraction to connect frameworks in a modular fashion. For dynamical systems and estimation from data these are evolution equations and inverse problems. When they are connected judiciously, linear operator learning for control systems becomes an ordinary inverse problem. Evolution equation theory prescribes which operator should be learned. Optimal solutions and regularization follow, enabling end-to-end guarantees. We showcase the efficacy of this way of modelling by employing operator models in optimal control obtaining finite-sample guarantees for value function approximation and deriving models for time-varying and controlled systems enabling the analysis of policies by simulating closed loops."
   },
   {
     "name": "Shunta Asami",
