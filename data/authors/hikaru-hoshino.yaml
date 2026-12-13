@@ -1,0 +1,8 @@
+schema: hugoblox/author/v1
+slug: hikaru-hoshino
+name: {display: Hikaru Hoshino, family: Hoshino, given: Hikaru}
+role: Japan
+affiliations: [{name: The University of Hyogo}]
+links: []
+user_groups: [Organizing Committee]
+weight: 10
