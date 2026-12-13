@@ -5,6 +5,16 @@ date: 2026-06-22
 type: landing
 
 sections:
+  - block: post-event-thanks
+    id: thank-you
+    content:
+      message: "Thank you very much for your attendance!"
+      image: "media/kot3-group-photo.jpg"
+      image_alt: "KOT3 participants in front of the Kyoto University Clock Tower"
+    design:
+      spacing:
+        padding: ["4rem", "0", "4rem", "0"]
+
   - block: dev-hero
     id: hero
     content:

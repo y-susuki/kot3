@@ -1,0 +1,22 @@
+{{/* KOT3 post-event thank-you banner */}}
+{{ $block := .wcBlock }}
+{{ $content := $block.content }}
+{{ if not (reflect.IsMap $content) }}{{ $content = dict }}{{ end }}
+{{ $message := index $content "message" | default "Thank you very much for your attendance!" }}
+{{ $image := index $content "image" | default "media/kot3-group-photo.jpg" }}
+{{ $imageAlt := index $content "image_alt" | default "KOT3 group photo" }}
+
+<div class="kot3-thanks-container">
+  <p class="kot3-thanks-message">{{ $message }}</p>
+  <figure class="kot3-thanks-photo">
+    <img
+      src="{{ $image | relURL }}"
+      alt="{{ $imageAlt }}"
+      width="2400"
+      height="1800"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+    >
+  </figure>
+</div>

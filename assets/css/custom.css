@@ -81,6 +81,39 @@ a:focus-visible, button:focus-visible {
 main .text-xs { font-size: max(.875rem, 14px) !important; line-height: 1.5; }
 main .text-sm { font-size: max(1rem, 16px) !important; line-height: 1.55; }
 
+/* Post-event group photo at the top of the home page. */
+#thank-you {
+  background: #fff !important;
+  color: var(--kot-brand);
+}
+.kot3-thanks-container {
+  width: min(100% - 2rem, 1440px);
+  margin-inline: auto;
+}
+.kot3-thanks-message {
+  margin: 0 0 clamp(1.5rem, 3vw, 2.5rem);
+  color: var(--kot-brand);
+  font-size: clamp(2rem, 5vw, 4.75rem);
+  font-weight: 750;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  text-align: center;
+  text-wrap: balance;
+}
+.kot3-thanks-photo {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--kot-border);
+  border-radius: clamp(.75rem, 1.5vw, 1.25rem);
+  background: var(--kot-brand-pale);
+  box-shadow: 0 1.5rem 4rem rgba(50, 23, 49, .14);
+}
+.kot3-thanks-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* Original hero composition, recolored for the KOT3 palette. */
 #hero {
   position: relative;
